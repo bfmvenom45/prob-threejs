@@ -14,7 +14,7 @@ const useModelScanner = () => {
       const knownModels = [
         '/models/asds.gltf',
         '/models/duck.glb', 
-        '/models/my-model.glb',
+        '/models/my-model.gltf',
         '/models/test-cube.gltf'
       ]
 

@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Large 3D models (use Git LFS or external storage)
+public/models/**/my-model.glb
+public/models/**/hacker-room.glb
+public/models/**/*.glb
+!public/models/duck.glb
+
+# Files larger than 100MB
+public/models/**/*
+!public/models/*.gltf
+!public/models/duck.glb
+!public/models/asds.bin
